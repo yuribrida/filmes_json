@@ -1,0 +1,38 @@
+[
+    {
+      "id": 1,
+      "titulo": "A Jornada das Estrelas",
+      "ano": 2021,
+      "genero": "Ficção Científica",
+      "diretor": "Lucas Andrade"
+    },
+    {
+      "id": 2,
+      "titulo": "O Último Guardião",
+      "ano": 2019,
+      "genero": "Ação",
+      "diretor": "Mariana Costa"
+    },
+    {
+      "id": 3,
+      "titulo": "Corações em Chamas",
+      "ano": 2020,
+      "genero": "Romance/Drama",
+      "diretor": "Fernando Ribeiro"
+    },
+    {
+      "id": 4,
+      "titulo": "Sombras da Noite",
+      "ano": 2022,
+      "genero": "Suspense/Terror",
+      "diretor": "Carla Souza"
+    },
+    {
+      "id": 5,
+      "titulo": "Além do Horizonte",
+      "ano": 2023,
+      "genero": "Aventura",
+      "diretor": "Rafael Martins"
+    }
+  ]
+  
